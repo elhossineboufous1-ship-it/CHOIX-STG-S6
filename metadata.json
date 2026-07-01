@@ -1,0 +1,6 @@
+{
+  "name": "Stratégix",
+  "description": "Manuel complet de Management Stratégique (11 stratégies croisées sur 15 chapitres théoriques) et Simulateur d'Examens Nationaux avec corrections types d'universités et évaluation intelligente assistée par IA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
